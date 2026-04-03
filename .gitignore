@@ -1,0 +1,6 @@
+.venv
+.env
+audi_system_ai.egg-info
+__pycache__
+.DS_Store
+*.pemtest.ipynb
